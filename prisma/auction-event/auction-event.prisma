@@ -1,0 +1,13 @@
+model AuctionEvent {
+  id        String           @id @default(uuid())
+  auctionId String
+  actorId   String?
+  type      AuctionEventType
+  metadata  Json
+  createdAt DateTime         @default(now())
+
+  auction Auction @relation(fields: [auctionId], references: [id], onDelete: Cascade)
+  actor   User?   @relation(fields: [actorId], references: [id])
+
+  @@index([auctionId, createdAt])
+}

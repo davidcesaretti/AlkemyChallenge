@@ -1,0 +1,26 @@
+[
+  {
+    "key": "OUTBID",
+    "type": "BELL",
+    "title": "Te superaron en una subasta",
+    "body": "Alguien superó tu puja en \"{{auctionTitle}}\". El nuevo precio es ${{newPrice}}."
+  },
+  {
+    "key": "AUCTION_WON",
+    "type": "BELL",
+    "title": "¡Ganaste la subasta!",
+    "body": "Felicitaciones, ganaste \"{{auctionTitle}}\" con una puja de ${{finalPrice}}."
+  },
+  {
+    "key": "AUCTION_ENDED_OWNER",
+    "type": "BELL",
+    "title": "Tu subasta finalizó",
+    "body": "La subasta \"{{auctionTitle}}\" cerró. Ganador: {{winnerName}} ({{winnerEmail}}) — ${{finalPrice}}."
+  },
+  {
+    "key": "AUCTION_ENDED_NO_BIDS_OWNER",
+    "type": "BELL",
+    "title": "Tu subasta finalizó sin pujas",
+    "body": "La subasta \"{{auctionTitle}}\" cerró sin recibir pujas."
+  }
+]

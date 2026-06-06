@@ -1,0 +1,15 @@
+model User {
+  id           String   @id @default(uuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  role         Role
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  createdAuctions Auction[]      @relation("CreatedAuctions")
+  wonAuctions     Auction[]      @relation("WonAuctions")
+  bids            Bid[]
+  auctionEvents   AuctionEvent[]
+  notifications   Notification[]
+}
